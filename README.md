@@ -100,7 +100,3 @@ oc_session_db(action="get_sessions_list", db_path="/path/to/opencode.db")
 
 - Bun runtime (opencode native)
 - OpenCode SQLite database at default or specified path
-
-## License
-
-Private — For personal use only
